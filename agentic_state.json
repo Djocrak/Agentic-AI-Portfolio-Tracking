@@ -1,14 +1,14 @@
 {
   "assets": {
     "000660.KS": {
-      "opportunity": 63,
-      "price": 1165000.0,
-      "r3": -35.91172651745834,
+      "opportunity": 67,
+      "price": 1191000.0,
+      "r3": -32.998946885210486,
       "signal": "THESIS REVIEW",
       "structural": 91,
-      "tactical": 20,
+      "tactical": 30,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284403+00:00"
+      "timestamp": "2026-12-14T08:58:01.859468+00:00"
     },
     "AAPL": {
       "opportunity": 73,
@@ -18,17 +18,17 @@
       "structural": 93,
       "tactical": 42,
       "target_weight": 2.1926574604243854,
-      "timestamp": "2026-12-13T08:27:10.284378+00:00"
+      "timestamp": "2026-12-14T08:58:01.859446+00:00"
     },
     "AKT-USD": {
       "opportunity": 49,
-      "price": 0.3756999969482422,
-      "r3": -47.28556451413267,
+      "price": 0.37119999527931213,
+      "r3": -45.70694279916573,
       "signal": "THESIS REVIEW",
       "structural": 81,
       "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284494+00:00"
+      "timestamp": "2026-12-14T08:58:01.859568+00:00"
     },
     "AMD": {
       "opportunity": 60,
@@ -38,7 +38,7 @@
       "structural": 88,
       "tactical": 18,
       "target_weight": 2.0747726507241495,
-      "timestamp": "2026-12-13T08:27:10.284431+00:00"
+      "timestamp": "2026-12-14T08:58:01.859521+00:00"
     },
     "AMZN": {
       "opportunity": 75,
@@ -48,7 +48,7 @@
       "structural": 93,
       "tactical": 47,
       "target_weight": 2.1926574604243854,
-      "timestamp": "2026-12-13T08:27:10.284367+00:00"
+      "timestamp": "2026-12-14T08:58:01.859431+00:00"
     },
     "ANET": {
       "opportunity": 78,
@@ -58,7 +58,7 @@
       "structural": 92,
       "tactical": 58,
       "target_weight": 2.1690804984843384,
-      "timestamp": "2026-12-13T08:27:10.284360+00:00"
+      "timestamp": "2026-12-14T08:58:01.859423+00:00"
     },
     "ARB-USD": {
       "opportunity": 68,
@@ -68,7 +68,7 @@
       "structural": 82,
       "tactical": 47,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284391+00:00"
+      "timestamp": "2026-12-14T08:58:01.859464+00:00"
     },
     "ARM": {
       "opportunity": 60,
@@ -78,17 +78,17 @@
       "structural": 87,
       "tactical": 20,
       "target_weight": 2.0511956887841025,
-      "timestamp": "2026-12-13T08:27:10.284434+00:00"
+      "timestamp": "2026-12-14T08:58:01.859524+00:00"
     },
     "AVAX-USD": {
       "opportunity": 50,
-      "price": 5.8480000495910645,
-      "r3": -42.3335896568071,
+      "price": 5.710999965667725,
+      "r3": -44.13304978883429,
       "signal": "THESIS REVIEW",
       "structural": 83,
       "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284491+00:00"
+      "timestamp": "2026-12-14T08:58:01.859565+00:00"
     },
     "AVGO": {
       "opportunity": 79,
@@ -98,17 +98,17 @@
       "structural": 95,
       "tactical": 54,
       "target_weight": 2.23981138430448,
-      "timestamp": "2026-12-13T08:27:10.284356+00:00"
+      "timestamp": "2026-12-14T08:58:01.859417+00:00"
     },
     "BTC-USD": {
       "opportunity": 61,
-      "price": 48427.5390625,
-      "r3": -40.770521884633936,
+      "price": 47008.30078125,
+      "r3": -43.42832894077722,
       "signal": "THESIS REVIEW",
       "structural": 99,
       "tactical": 5,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284418+00:00"
+      "timestamp": "2026-12-14T08:58:01.859498+00:00"
     },
     "CEG": {
       "opportunity": 56,
@@ -118,7 +118,7 @@
       "structural": 87,
       "tactical": 10,
       "target_weight": 2.0511956887841025,
-      "timestamp": "2026-12-13T08:27:10.284455+00:00"
+      "timestamp": "2026-12-14T08:58:01.859549+00:00"
     },
     "COIN": {
       "opportunity": 61,
@@ -128,7 +128,7 @@
       "structural": 91,
       "tactical": 15,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284424+00:00"
+      "timestamp": "2026-12-14T08:58:01.859506+00:00"
     },
     "CRCL": {
       "opportunity": 59,
@@ -138,7 +138,7 @@
       "structural": 92,
       "tactical": 10,
       "target_weight": 2.1690804984843384,
-      "timestamp": "2026-12-13T08:27:10.284439+00:00"
+      "timestamp": "2026-12-14T08:58:01.859532+00:00"
     },
     "CRM": {
       "opportunity": 56,
@@ -148,7 +148,7 @@
       "structural": 84,
       "tactical": 13,
       "target_weight": 1.9804648029639609,
-      "timestamp": "2026-12-13T08:27:10.284458+00:00"
+      "timestamp": "2026-12-14T08:58:01.859552+00:00"
     },
     "CRWD": {
       "opportunity": 74,
@@ -158,7 +158,7 @@
       "structural": 91,
       "tactical": 49,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284373+00:00"
+      "timestamp": "2026-12-14T08:58:01.859440+00:00"
     },
     "EQIX": {
       "opportunity": 61,
@@ -168,17 +168,17 @@
       "structural": 84,
       "tactical": 26,
       "target_weight": 1.9804648029639609,
-      "timestamp": "2026-12-13T08:27:10.284426+00:00"
+      "timestamp": "2026-12-14T08:58:01.859510+00:00"
     },
     "ETH-USD": {
-      "opportunity": 62,
-      "price": 1487.8399658203125,
-      "r3": -39.13165265826669,
+      "opportunity": 60,
+      "price": 1471.81005859375,
+      "r3": -41.04802400271147,
       "signal": "THESIS REVIEW",
       "structural": 96,
-      "tactical": 11,
+      "tactical": 6,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284408+00:00"
+      "timestamp": "2026-12-14T08:58:01.859513+00:00"
     },
     "ETN": {
       "opportunity": 60,
@@ -188,17 +188,17 @@
       "structural": 90,
       "tactical": 15,
       "target_weight": 2.121926574604244,
-      "timestamp": "2026-12-13T08:27:10.284429+00:00"
+      "timestamp": "2026-12-14T08:58:01.859517+00:00"
     },
     "FIL-USD": {
-      "opportunity": 49,
-      "price": 0.40119999647140503,
-      "r3": -63.449788317801215,
+      "opportunity": 47,
+      "price": 0.4032000005245209,
+      "r3": -65.20889607784646,
       "signal": "THESIS REVIEW",
       "structural": 78,
-      "tactical": 5,
+      "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284497+00:00"
+      "timestamp": "2026-12-14T08:58:01.859576+00:00"
     },
     "GEV": {
       "opportunity": 59,
@@ -208,7 +208,7 @@
       "structural": 91,
       "tactical": 10,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284442+00:00"
+      "timestamp": "2026-12-14T08:58:01.859535+00:00"
     },
     "GOOGL": {
       "opportunity": 62,
@@ -218,7 +218,7 @@
       "structural": 94,
       "tactical": 15,
       "target_weight": 2.2162344223644324,
-      "timestamp": "2026-12-13T08:27:10.284410+00:00"
+      "timestamp": "2026-12-14T08:58:01.859487+00:00"
     },
     "HOOD": {
       "opportunity": 62,
@@ -228,17 +228,17 @@
       "structural": 90,
       "tactical": 20,
       "target_weight": 2.121926574604244,
-      "timestamp": "2026-12-13T08:27:10.284413+00:00"
+      "timestamp": "2026-12-14T08:58:01.859490+00:00"
     },
     "LINK-USD": {
-      "opportunity": 57,
-      "price": 7.260000228881836,
-      "r3": -42.47208132222906,
+      "opportunity": 55,
+      "price": 7.2170000076293945,
+      "r3": -43.944804739064566,
       "signal": "THESIS REVIEW",
       "structural": 91,
-      "tactical": 5,
+      "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284450+00:00"
+      "timestamp": "2026-12-14T08:58:01.859556+00:00"
     },
     "META": {
       "opportunity": 74,
@@ -248,7 +248,7 @@
       "structural": 94,
       "tactical": 45,
       "target_weight": 2.2162344223644324,
-      "timestamp": "2026-12-13T08:27:10.284370+00:00"
+      "timestamp": "2026-12-14T08:58:01.859435+00:00"
     },
     "MRVL": {
       "opportunity": 63,
@@ -258,7 +258,7 @@
       "structural": 86,
       "tactical": 28,
       "target_weight": 2.027618726844055,
-      "timestamp": "2026-12-13T08:27:10.284405+00:00"
+      "timestamp": "2026-12-14T08:58:01.859483+00:00"
     },
     "MSFT": {
       "opportunity": 63,
@@ -268,7 +268,7 @@
       "structural": 96,
       "tactical": 13,
       "target_weight": 2.263388346244527,
-      "timestamp": "2026-12-13T08:27:10.284400+00:00"
+      "timestamp": "2026-12-14T08:58:01.859480+00:00"
     },
     "MU": {
       "opportunity": 68,
@@ -278,7 +278,7 @@
       "structural": 92,
       "tactical": 31,
       "target_weight": 2.1690804984843384,
-      "timestamp": "2026-12-13T08:27:10.284388+00:00"
+      "timestamp": "2026-12-14T08:58:01.859459+00:00"
     },
     "NET": {
       "opportunity": 73,
@@ -288,7 +288,7 @@
       "structural": 91,
       "tactical": 45,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284382+00:00"
+      "timestamp": "2026-12-14T08:58:01.859451+00:00"
     },
     "NOW": {
       "opportunity": 56,
@@ -298,7 +298,7 @@
       "structural": 91,
       "tactical": 3,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284453+00:00"
+      "timestamp": "2026-12-14T08:58:01.859545+00:00"
     },
     "NVDA": {
       "opportunity": 66,
@@ -308,7 +308,7 @@
       "structural": 97,
       "tactical": 20,
       "target_weight": 2.2869653081845738,
-      "timestamp": "2026-12-13T08:27:10.284394+00:00"
+      "timestamp": "2026-12-14T08:58:01.859472+00:00"
     },
     "OKTA": {
       "opportunity": 72,
@@ -318,27 +318,27 @@
       "structural": 82,
       "tactical": 56,
       "target_weight": 1.9333108790838667,
-      "timestamp": "2026-12-13T08:27:10.284385+00:00"
+      "timestamp": "2026-12-14T08:58:01.859455+00:00"
     },
     "ONDO-USD": {
       "opportunity": 52,
-      "price": 0.21762000024318695,
-      "r3": -53.57162522174252,
+      "price": 0.21443000435829163,
+      "r3": -54.16085932274366,
       "signal": "THESIS REVIEW",
       "structural": 87,
       "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284484+00:00"
+      "timestamp": "2026-12-14T08:58:01.859559+00:00"
     },
     "OP-USD": {
       "opportunity": 48,
-      "price": 0.062449999153614044,
-      "r3": -52.24512759857611,
+      "price": 0.062300000339746475,
+      "r3": -60.76949642510061,
       "signal": "THESIS REVIEW",
       "structural": 80,
       "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284500+00:00"
+      "timestamp": "2026-12-14T08:58:01.859572+00:00"
     },
     "PANW": {
       "opportunity": 81,
@@ -348,7 +348,7 @@
       "structural": 92,
       "tactical": 65,
       "target_weight": 2.1690804984843384,
-      "timestamp": "2026-12-13T08:27:10.284331+00:00"
+      "timestamp": "2026-12-14T08:58:01.859392+00:00"
     },
     "PLTR": {
       "opportunity": 76,
@@ -358,7 +358,7 @@
       "structural": 91,
       "tactical": 54,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284364+00:00"
+      "timestamp": "2026-12-14T08:58:01.859427+00:00"
     },
     "PWR": {
       "opportunity": 60,
@@ -368,17 +368,17 @@
       "structural": 86,
       "tactical": 21,
       "target_weight": 2.027618726844055,
-      "timestamp": "2026-12-13T08:27:10.284436+00:00"
+      "timestamp": "2026-12-14T08:58:01.859529+00:00"
     },
     "RENDER-USD": {
-      "opportunity": 52,
-      "price": 1.0681999921798706,
-      "r3": -48.76758073068328,
+      "opportunity": 50,
+      "price": 1.0546000003814697,
+      "r3": -47.41599964526441,
       "signal": "THESIS REVIEW",
       "structural": 84,
-      "tactical": 5,
+      "tactical": 0,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284488+00:00"
+      "timestamp": "2026-12-14T08:58:01.859562+00:00"
     },
     "SIEGY": {
       "opportunity": 58,
@@ -388,17 +388,17 @@
       "structural": 83,
       "tactical": 21,
       "target_weight": 1.9568878410239137,
-      "timestamp": "2026-12-13T08:27:10.284447+00:00"
+      "timestamp": "2026-12-14T08:58:01.859542+00:00"
     },
     "SOL-USD": {
       "opportunity": 58,
-      "price": 57.9900016784668,
-      "r3": -45.064085926754046,
+      "price": 57.369998931884766,
+      "r3": -46.246540330747166,
       "signal": "THESIS REVIEW",
       "structural": 94,
       "tactical": 5,
       "target_weight": 2.3076923076923075,
-      "timestamp": "2026-12-13T08:27:10.284444+00:00"
+      "timestamp": "2026-12-14T08:58:01.859538+00:00"
     },
     "TSLA": {
       "opportunity": 62,
@@ -408,17 +408,17 @@
       "structural": 86,
       "tactical": 27,
       "target_weight": 2.027618726844055,
-      "timestamp": "2026-12-13T08:27:10.284415+00:00"
+      "timestamp": "2026-12-14T08:58:01.859494+00:00"
     },
     "TSM": {
       "opportunity": 64,
       "price": 330.9700012207031,
-      "r3": -19.542866070695318,
+      "r3": -19.54287203954328,
       "signal": "THESIS REVIEW",
       "structural": 94,
       "tactical": 20,
       "target_weight": 2.2162344223644324,
-      "timestamp": "2026-12-13T08:27:10.284397+00:00"
+      "timestamp": "2026-12-14T08:58:01.859476+00:00"
     },
     "VRT": {
       "opportunity": 61,
@@ -428,7 +428,7 @@
       "structural": 91,
       "tactical": 15,
       "target_weight": 2.145503536544291,
-      "timestamp": "2026-12-13T08:27:10.284421+00:00"
+      "timestamp": "2026-12-14T08:58:01.859502+00:00"
     }
   },
   "discovery_seen": [
@@ -462,7 +462,6 @@
     "GPN",
     "APCX",
     "APCXW",
-    "USDC-USD",
     "MARA",
     "UCL",
     "INDI",
@@ -482,53 +481,54 @@
     "UBTRF",
     "UBTRY",
     "UCAR",
-    "TSMWF",
-    "SNOW",
-    "KOPN",
-    "KMNO (protocol)",
-    "ROK",
-    "GROVE (protocol)",
-    "MORPHO (protocol)",
-    "JPM",
-    "ISRG",
-    "RAY (protocol)",
-    "COMP (protocol)",
-    "ASML",
-    "ABLZF",
-    "W (protocol)",
-    "MS",
-    "XVS (protocol)",
-    "INTC",
-    "HYPE (protocol)",
-    "TER",
-    "CRV (protocol)",
-    "GREEL",
-    "DDOG",
     "VEEE",
-    "FITB",
-    "INTU",
-    "ZRO (protocol)",
-    "JUP (protocol)",
-    "AIEV",
-    "SNPTF",
-    "HPE",
-    "BNB-USD",
+    "RAY (protocol)",
+    "AAVE (protocol)",
+    "TER",
+    "UBER",
+    "ROK",
+    "SOTGY",
     "SYRUP (protocol)",
-    "JST (protocol)",
+    "RIOT",
+    "COMP (protocol)",
+    "ABLZF",
+    "KOPN",
+    "SMCIP",
+    "SKY (protocol)",
     "POL (protocol)",
     "TSEM",
-    "RIOT",
-    "SAP",
-    "SOTGY",
-    "SMCIP",
-    "CT (protocol)",
+    "SNPTF",
     "UNI (protocol)",
-    "ABBNY",
-    "SKY (protocol)",
+    "ISRG",
+    "HPE",
+    "XVS (protocol)",
+    "CRV (protocol)",
+    "USDC-USD",
+    "MORPHO (protocol)",
     "CAKE (protocol)",
-    "UBER",
+    "MS",
+    "ZRO (protocol)",
+    "JPM",
+    "HYPE (protocol)",
+    "INTC",
+    "CT (protocol)",
+    "GROVE (protocol)",
+    "INTU",
+    "GREEL",
+    "DDOG",
     "SYM",
-    "AAVE (protocol)"
+    "ABBNY",
+    "SNOW",
+    "AIEV",
+    "BNB-USD",
+    "FITB",
+    "W (protocol)",
+    "SAP",
+    "JST (protocol)",
+    "TSMWF",
+    "KMNO (protocol)",
+    "ASML",
+    "JUP (protocol)"
   ],
   "discovery_sources": {
     "coingecko": true,
@@ -536,6 +536,6 @@
     "gdelt": false,
     "sec_issuer_list": true
   },
-  "last_discovery_scan": "2026-12-13T08:27:10.284575+00:00",
+  "last_discovery_scan": "2026-12-14T08:58:01.859706+00:00",
   "last_weekly": "2026-12-07T21:11:53.049416+00:00"
 }
